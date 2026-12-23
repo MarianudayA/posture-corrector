@@ -89,11 +89,6 @@ options:
 | `posture.py` | Posture measurement and scoring |
 | `posture_detector.py` | Project 4 — Posture Detector |
 
----
-
-Part of [cv-lab](../README.md), which covers setup,
-the shared `common/` toolkit and the test suite.
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
